@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-dark: #1E3A29;
+  --primary: #2A4E3A;
+  --primary-light: #467356;
+  --secondary: #2A4365;
+  --secondary-light: #3B5F94;
+  --accent: #BF8C60;
+  --error: #B91C1C;
+  --warning: #D97706;
+  --success: #059669;
+}
+
+@layer base {
+  body {
+    @apply font-body text-gray-800 bg-gradient-to-br from-green-50 to-emerald-50;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+  
+  h1 {
+    @apply text-3xl md:text-4xl;
+  }
+  
+  h2 {
+    @apply text-2xl md:text-3xl;
+  }
+  
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-200 ease-in-out shadow-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-[#1B4332] via-[#2D6A4F] to-[#40916C] text-white hover:opacity-90;
+  }
+  
+  .btn-secondary {
+    @apply bg-gradient-to-r from-[#184E77] via-[#1E6091] to-[#1A759F] text-white hover:opacity-90;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-light bg-white bg-opacity-90 backdrop-blur-sm;
+  }
+  
+  .form-group {
+    @apply mb-4;
+  }
+  
+  .card {
+    @apply bg-white bg-opacity-90 backdrop-blur-sm rounded-lg shadow-md p-6 border border-gray-100;
+  }
+  
+  .nav-link {
+    @apply text-gray-600 hover:text-primary transition-colors duration-200;
+  }
+  
+  .nav-link.active {
+    @apply text-primary font-medium;
+  }
+  
+  .page-container {
+    @apply max-w-7xl mx-auto px-4 py-6;
+  }
+
+  .animated-fade {
+    @apply transition-opacity duration-300 ease-in-out;
+  }
+
+  .animated-slide {
+    @apply transition-transform duration-300 ease-in-out;
+  }
+
+  .header-gradient {
+    @apply bg-gradient-to-r from-[#1B4332] via-[#2D6A4F] to-[#40916C] text-white;
+  }
+
+  .glass-effect {
+    @apply bg-white bg-opacity-70 backdrop-blur-sm border border-white border-opacity-20;
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 70vh;
+  @apply rounded-lg shadow-lg;
+}
