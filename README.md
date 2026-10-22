@@ -23,7 +23,7 @@ A comprehensive web application for mapping and managing cemetery plots. Built w
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/blutech18/Mapping.git
+   git clone https://github.com/cristanjdev/Mapping.git
    cd Mapping
    ```
 
